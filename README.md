@@ -4,7 +4,7 @@ A curated list of **omni-modal** models: models that understand and/or generate 
 
 Entries within each section are sorted newest first. Dates are the first arXiv version (YYYY-MM), or the dated official release/model card when there is no paper. For API-only entries, release dates were checked against official changelogs; dated snapshots are used when a separate release date is unavailable. Modality shorthand: **T** text, **I** image, **V** video, **A** audio/speech.
 
-**Stats:** 920 model, method & dataset entries · 157 benchmarks · 37 surveys. Last researched: 2026-10-06. Counts are table entries, including related methods and systems.
+**Stats:** 920 model, method & dataset entries · 158 benchmarks · 37 surveys. Last researched: 2026-10-06. Counts are table entries, including related methods and systems.
 
 Contributions are welcome. Please open a PR that adds the paper to the right section in date order, with arXiv and code links.
 
@@ -1191,6 +1191,7 @@ These works improve the representation, runtime, tooling or training data of omn
 
 | Date | Model | Paper | Evaluates | Code |
 |:---:|---|---|---|:---:|
+| 2026-12 | **AICC Bench** | [AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293) | When to search given previous results and whether a correct spoken answer arrives before the next caller turn | [Code](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts) |
 | 2026-09 | **Floor-Self-Selection Study** | [Full-Duplex Speech Models Take the Floor When Asked, Not When Needed](https://arxiv.org/abs/2609.19596) | Whether models initiate speech when useful | — |
 | 2026-09 | **DuplexSpeechBench-IFEval** | [DuplexSpeechBench-IFEval: Evaluating Implicit Instruction Following in Full-Duplex Voice Agents](https://arxiv.org/abs/2609.03423) | Implicit instruction following in duplex voice interaction | — |
 | 2026-09 | **DuplexJail** | [DuplexJail: Spoken Interruption Attacks on Full-Duplex Speech Models](https://arxiv.org/abs/2609.09420) | Safety under timed spoken interruption attacks | — |
